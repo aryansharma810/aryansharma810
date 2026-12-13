@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3c88,100:ff7a3d&height=170&section=header&text=Aryan%20Sharma&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineering%20%C2%B7%20Product%20Management&descAlignY=58&descSize=17" width="100%" alt="Aryan Sharma" />
 
-<a href="https://aryansharma265.netlify.app/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=1F3C88&center=true&vCenter=true&width=560&lines=MSc+Computer+Science+%26+Business+Studies+%40+Leiden;Machine+learning+%C2%B7+deep+learning+%C2%B7+NLP;Best+Paper+Award+%E2%80%94+ICDAM+2025;Building+products+where+tech+meets+business" alt="Typing intro" /></a>
+<a href="https://aryansharma265.netlify.app/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=E8662A&center=true&vCenter=true&width=560&lines=MSc+Computer+Science+%26+Business+Studies+%40+Leiden;Machine+learning+%C2%B7+deep+learning+%C2%B7+NLP;Best+Paper+Award+%E2%80%94+ICDAM+2025;Building+products+where+tech+meets+business" alt="Typing intro" /></a>
 
 <p>
   <a href="https://aryansharma265.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-aryansharma265.netlify.app-1f3c88?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
